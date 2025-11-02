@@ -1,0 +1,38 @@
+.app-container{
+    max-width: 1110px;
+    margin: auto;
+} 
+
+.title{
+    font-family: "Roboto";
+    font-size: 48px;
+    font-weight: bold;
+    color: #3e4c59;
+    text-align: center;
+    margin-top: 48px;
+    margin-bottom: 24px;
+}
+
+.description{
+    font-family: "Roboto";
+    font-size: 20px;
+    text-align: center;
+    color: #616e7c;
+    max-width: 730px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+.tabs-container{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+.project-list-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* margin-top: 12px;
+    margin-bottom: 50px; */
+}

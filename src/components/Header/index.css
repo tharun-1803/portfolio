@@ -1,0 +1,45 @@
+.nav-header{
+    display: flex;
+    justify-content: center;
+    height: 100px;
+    width: 100%;
+    max-width: 1110px;
+    margin: auto;
+}
+
+.nav-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    width: 90%;
+}
+
+.website-logo{
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 900;
+    color: #1d4ed8;
+    background-color: #dbeafe;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-menu{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    /* justify-content: flex-end;
+    align-items: center; */  
+}
+
+.social-network-img{
+    width: 30px;
+    margin-left: 15px;
+}

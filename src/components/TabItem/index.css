@@ -1,0 +1,19 @@
+.tab-item-container{
+    margin-right: 24px;
+}
+
+.tab-item-btn{
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: bold;
+    color: #9aa5b1;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.active-tab-item{
+    color: #3e4c59;
+    border-bottom: 2px solid #0b69ff;
+}
